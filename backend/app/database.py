@@ -7,7 +7,7 @@ load_dotenv()
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "mysql+pymysql://root:password@localhost:3306/placementpulse"
+    "mysql+pymysql://root:rootpassword@localhost:3306/placementpulse"
 )
 
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)
